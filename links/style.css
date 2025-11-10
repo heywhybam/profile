@@ -1,0 +1,1430 @@
+#link{
+    display: flex;
+    flex-direction: row;
+    padding: 15px;
+    background-color: rgb(0, 0, 0);
+justify-content: center;
+    gap: 20px;
+    
+
+
+}
+a{
+    color: white;
+    text-decoration: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+#parent{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: url(image/bammi.jpg);
+    background-color: rgba(0, 0, 0, 0.99);
+    left: 0;
+    top: 0;
+
+}
+
+#overlay{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.1);
+
+}
+.slider{
+    width: 450px;
+    height: 650px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 10px;
+    background-size: cover;
+    background-position: center 40%;
+    animation: slideshow 25s infinite;
+    transition: background-image 1s ease-in-out;
+
+}
+
+@keyframes slideshow{
+    0%{
+        background-image: url(image/IMG_E6645.JPG);
+    }
+    20%{
+        background-image: url(image/IMG_6046\ copy.jpg);
+    }
+    40%{
+        background-image: url(image/bammi.jpg);
+    }
+    60%{
+        background-image: url(image/WFRS0089.PNG);
+    }
+    80%{
+        background-image: url(image/BLJ_8733\ copy\ 2.jpg);
+    }
+    100%{
+        background-image: url(image/IMG_E6645.JPG);
+    }
+
+}
+#heywhybam{
+    position: absolute;
+    left: 50px;
+    top: 30px;
+    color: rgb(255, 255, 255);
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.8);
+
+}
+
+#bam{
+    font-size: 70px;
+
+}
+#home{
+    position: absolute;
+    font-size: 20;
+    left: 120px;
+    
+    
+}
+
+#number{
+    position: absolute;
+    top: 82%;
+    left: 30%;
+    font-size: 18px;
+
+}
+#ig{
+    position: absolute;
+    top: 82%;
+    font-size: 19px;
+    left: 30%;
+    
+}
+#igp{
+    background-image: url(image/IMG_6641.JPG);
+     position: absolute;
+ height: 3%;
+    width: 2%;
+    background-color: white;
+    text-align: center;
+    top:82%;
+    box-shadow: 20px 15px 20px rgb(233, 222, 222);
+    left: 28%;
+      border-radius: 15px;
+
+
+}
+#name{
+    position: absolute;
+    width: 40%;
+    height:60%;
+    background-color: rgba(0, 0, 0, 0.1);
+    left: 30%;
+    bottom: 25%;
+}
+#client{
+    position: absolute;
+    padding: 10px;
+    left: 25%;
+    width: 50%;
+    border-radius: 20px;
+    top: 15%;
+}
+#date{
+    position: absolute;
+    padding: 10px;
+    left: 25%;
+    width: 50%;
+    border-radius: 20px;
+    top: 28%;
+}
+#location{
+    position: absolute;
+    padding: 10px;
+    left: 25%;
+    width: 50%;
+    border-radius: 20px;
+    top: 40%;
+}
+#event{
+    position: absolute;
+    padding: 10px;
+    left: 25%;
+    width: 50%;
+    border-radius: 20px;
+    top: 50%;
+}
+#submit{
+    position: absolute;
+    padding: 10px;
+    left: 25%;
+    width: 50%;
+    border-radius: 20px;
+    top: 65%;
+    background-color: blue;
+    color: white;
+
+}
+#submit:hover{
+    background-color: rgb(255, 0, 0);
+    color: rgb(249, 249, 249);
+    position: absolute;
+}
+
+
+#booking{
+    position: absolute;
+    left: 37%;
+    top: 5px;
+    font-size: 22px;
+}
+
+#hello{
+    position: absolute;
+    left: 20%;
+    top: 20%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#tiktok{
+      background-image: url(image/IMG_6641.JPG);
+     position: absolute;
+ height: 2%;
+    width:2%;
+    background-color: white;
+    text-align: center;
+    top:77.4%;
+    box-shadow: 20px 15px 20px rgb(233, 222, 222);
+    left: 28%;
+      border-radius: 15px;
+}
+
+#tik{
+    position: absolute;
+    top:77%;
+    font-size: 19px;
+    left: 30%;
+    color: white;
+}
+
+#i{
+    position: absolute;
+    font-size: 44px;
+    color: rgb(47, 0, 255);
+    left: 22px;
+    top: 22%;
+}
+
+#info{
+    position: absolute;
+    left: 33px;
+    bottom: 30%;
+    
+
+}
+#down{
+    position: absolute;
+    padding: 1px;
+    background-color: rgb(185, 112, 3);
+    top: 97%;
+    width: 99.3%;
+    color: white;
+    bottom: 0;
+    
+    
+}
+#call{
+    position: absolute;
+    left: 30%;
+}
+
+#price{
+    position: absolute;
+    height: 87%;
+    width: 50%;
+    left: 1%;
+    bottom: 5%;
+    top: 9%;
+
+}
+#price2{
+    position: absolute;
+    height: 87%;
+    width: 50%;
+    left: 50%;
+    bottom: 5%;
+    top: 8%;
+
+}
+
+@media (max-width:320px) {
+    #link{
+    display: flex;
+    flex-direction: row;
+    padding: 15px;
+    background-color: rgb(0, 0, 0);
+justify-content: center;
+    gap: 10px;
+    
+
+
+}
+a{
+    color: white;
+    text-decoration: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 10px;
+
+}
+#service{
+    font-size: 20px;
+    
+}
+
+#parent{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: url(image/bammi.jpg);
+    background-color: rgba(0, 0, 0, 0.3);
+    left: 0;
+    top: 0;
+
+}
+
+#overlay{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.1);
+
+}
+
+
+#heywhybam{
+    position: absolute;
+    left: 0;
+    font-size: 1px;
+
+}
+
+#bam{
+    font-size: 30px;
+
+}
+#home{
+    position: absolute;
+    font-size: 10px;
+    left: 0;
+    top: 89%;
+    
+}
+.slider{
+    width: 450px;
+    height: 650px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 10px;
+    background-size: cover;
+    background-position: center 40%;
+    animation: slideshow 25s infinite;
+    transition: background-image 1s ease-in-out;
+
+}
+
+@keyframes slideshow{
+    0%{
+        background-image: url(image/IMG_E6645.JPG);
+    }
+    20%{
+        background-image: url(image/IMG_6046\ copy.jpg);
+    }
+    40%{
+        background-image: url(image/bammi.jpg);
+    }
+    60%{
+        background-image: url(image/WFRS0089.PNG);
+    }
+    80%{
+        background-image: url(image/BLJ_8733\ copy\ 2.jpg);
+    }
+    100%{
+        background-image: url(image/IMG_E6645.JPG);
+    }
+
+}
+
+#number{
+    position: absolute;
+    top: 82%;
+    left: 30%;
+    font-size: 18px;
+
+}
+#ig{
+    position: absolute;
+    top: 82%;
+    font-size: 19px;
+    left: 30%;
+    
+}
+#igp{
+    background-image: url(image/IMG_6641.JPG);
+     position: absolute;
+ height: 3%;
+    width: 2%;
+    background-color: white;
+    text-align: center;
+    top:82%;
+    box-shadow: 20px 15px 20px rgb(233, 222, 222);
+    left: 28%;
+      border-radius: 15px;
+
+
+}
+#name{
+    position: absolute;
+    width: 40%;
+    height:60%;
+    background-color: rgba(0, 0, 0, 0.1);
+    left: 30%;
+    bottom: 25%;
+}
+#client{
+    position: absolute;
+    padding: 10px;
+    left: 25%;
+    width: 50%;
+    border-radius: 20px;
+    top: 15%;
+}
+#date{
+    position: absolute;
+    padding: 10px;
+    left: 25%;
+    width: 50%;
+    border-radius: 20px;
+    top: 28%;
+}
+#location{
+    position: absolute;
+    padding: 10px;
+    left: 25%;
+    width: 50%;
+    border-radius: 20px;
+    top: 40%;
+}
+#event{
+    position: absolute;
+    padding: 10px;
+    left: 25%;
+    width: 50%;
+    border-radius: 20px;
+    top: 50%;
+}
+#submit{
+    position: absolute;
+    padding: 10px;
+    left: 25%;
+    width: 50%;
+    border-radius: 20px;
+    top: 65%;
+    background-color: blue;
+    color: white;
+
+}
+#submit:hover{
+    background-color: rgb(255, 0, 0);
+    color: rgb(249, 249, 249);
+    position: absolute;
+}
+
+
+#booking{
+    position: absolute;
+    left: 37%;
+    top: 5px;
+    font-size: 22px;
+}
+
+#hello{
+    position: absolute;
+    left: 8%;
+    top: 10%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 10px;
+}
+
+#tiktok{
+      background-image: url(image/IMG_6641.JPG);
+     position: absolute;
+ height: 2%;
+    width:2%;
+    background-color: white;
+    text-align: center;
+    top:77.4%;
+    box-shadow: 20px 15px 20px rgb(233, 222, 222);
+    left: 28%;
+      border-radius: 15px;
+}
+
+#tik{
+    position: absolute;
+    top:77%;
+    font-size: 19px;
+    left: 30%;
+    color: white;
+}
+
+#i{
+    position: absolute;
+    font-size: 44px;
+    color: rgb(47, 0, 255);
+    left: 22px;
+    top: 22%;
+}
+
+#info{
+    position: absolute;
+    left: 33px;
+    bottom: 30%;
+    
+
+}
+#down{
+    position: absolute;
+    padding: 1px;
+    background-color: rgb(185, 112, 3);
+    top: 97%;
+    width: 99.3%;
+    color: white;
+    bottom: 0;
+    
+    
+}
+#call{
+    position: absolute;
+    left: 30%;
+}
+
+#price{
+    position: absolute;
+    height: 43%;
+    width: 95%;
+    left: 1%;
+    top: 9%;
+
+}
+#price2{
+    position: absolute;
+    height: 43%;
+    width: 95%;
+    left: 1%;
+    top: 53%;
+
+}
+
+}
+
+@media (min-width:321px) and (max-width:425px){
+    #link{
+    display: flex;
+    flex-direction: row;
+    padding: 15px;
+    background-color: rgb(0, 0, 0);
+justify-content: center;
+    gap: 10px;
+    
+
+
+}
+a{
+    color: white;
+    text-decoration: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 10px;
+
+}
+#service{
+    font-size: 20px;
+    
+}
+
+#parent{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: url(image/bammi.jpg);
+    background-color: rgba(0, 0, 0, 0.99);
+    left: 0;
+    top: 0;
+
+
+
+
+}
+
+#overlay{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.1);
+
+}
+#parent2{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(216, 220, 227);
+    left: 0;
+    top: 0;
+
+}
+
+.slider{
+    width: 450px;
+    height: 650px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 10px;
+    background-size: cover;
+    background-position: center 40%;
+    animation: slideshow 25s infinite;
+    transition: background-image 1s ease-in-out;
+
+}
+
+@keyframes slideshow{
+    0%{
+        background-image: url(image/IMG_E6645.JPG);
+    }
+    20%{
+        background-image: url(image/IMG_6046\ copy.jpg);
+    }
+    40%{
+        background-image: url(image/bammi.jpg);
+    }
+    60%{
+        background-image: url(image/WFRS0089.PNG);
+    }
+    80%{
+        background-image: url(image/BLJ_8733\ copy\ 2.jpg);
+    }
+    100%{
+        background-image: url(image/IMG_E6645.JPG);
+    }
+
+}
+#heywhybam{
+    position: absolute;
+    left: 50px;
+    top: 40px;
+    color: rgb(255, 255, 255);
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.8);
+
+}
+
+#bam{
+    font-size: 70px;
+
+}
+#home{
+    position: absolute;
+    font-size: 20;
+    left: 120px;
+    
+    
+}
+
+#number{
+    position: absolute;
+    top: 82%;
+    left: 30%;
+    font-size: 18px;
+    color: white;
+
+}
+#ig{
+    position: absolute;
+    top: 82%;
+    font-size: 19px;
+    left: 30%;
+    color: white;
+    
+}
+#igp{
+    background-image: url(image/IMG_6641.JPG);
+     position: absolute;
+ height: 3%;
+    width: 2%;
+    background-color: white;
+    text-align: center;
+    top:82%;
+    box-shadow: 20px 15px 20px rgb(233, 222, 222);
+    left: 28%;
+      border-radius: 15px;
+
+
+}
+#name{
+    position: absolute;
+    width: 80%;
+    height:50%;
+    background-color: rgba(0, 0, 0, 0.8);
+    left: 10%;
+    border-radius: 12px;
+    bottom: 25%;
+    
+}
+#client{
+    position: absolute;
+    padding: 10px;
+    left: 25%;
+    width: 50%;
+    border-radius: 20px;
+    top: 15%;
+}
+#date{
+    position: absolute;
+    padding: 10px;
+    left: 25%;
+    width: 50%;
+    border-radius: 20px;
+    top: 28%;
+}
+#location{
+    position: absolute;
+    padding: 10px;
+    left: 25%;
+    width: 50%;
+    border-radius: 20px;
+    top: 40%;
+}
+#event{
+    position: absolute;
+    padding: 10px;
+    left: 25%;
+    width: 50%;
+    border-radius: 20px;
+    top: 50%;
+}
+#submit{
+    position: absolute;
+    padding: 10px;
+    left: 25%;
+    width: 50%;
+    border-radius: 20px;
+    top: 65%;
+    background-color: blue;
+    color: white;
+
+}
+#submit:hover{
+    background-color: rgb(255, 0, 0);
+    color: rgb(249, 249, 249);
+    position: absolute;
+}
+
+
+#booking{
+    position: absolute;
+    left: 27%;
+    top: 3px;
+    font-size: 22px;
+    color: rgb(0, 4, 255);
+}
+
+#hello{
+    position: absolute;
+    left: 8%;
+    top: 10%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 10px;
+}
+
+#tiktok{
+      background-image: url(image/IMG_6641.JPG);
+     position: absolute;
+ height: 2%;
+    width:2%;
+    background-color: white;
+    text-align: center;
+    top:77.4%;
+    box-shadow: 20px 15px 20px rgb(233, 222, 222);
+    left: 28%;
+      border-radius: 15px;
+}
+
+#tik{
+    position: absolute;
+    top:77%;
+    font-size: 19px;
+    left: 30%;
+    color: white;
+}
+
+#i{
+    position: absolute;
+    font-size: 44px;
+    color: rgb(47, 0, 255);
+    left: 22px;
+    top: 22%;
+}
+
+#info{
+    position: absolute;
+    left: 33px;
+    bottom: 30%;
+    
+
+}
+#down{
+    position: absolute;
+    padding: 1px;
+    background-color: rgb(185, 112, 3);
+    top: 97%;
+    width: 99.3%;
+    color: white;
+    bottom: 0;
+    
+    
+}
+#call{
+    position: absolute;
+    left: 10%;
+}
+#call p:hover{
+    animation-direction: normal;
+}
+
+
+#price{
+    position: absolute;
+    height: 43%;
+    width: 95%;
+    left: 1%;
+    top: 9%;
+
+}
+#price2{
+    position: absolute;
+    height: 43%;
+    width: 95%;
+    left: 1%;
+    top: 53%;
+
+}
+#last{
+    position: absolute;
+right: 0;
+top: 10%;
+height: 50%;
+
+background-image: cover;
+
+}
+}
+@media (min-width:425px) and (max-width:556px) {
+   #link{
+    display: flex;
+    flex-direction: row;
+    padding: 15px;
+    background-color: rgb(0, 0, 0);
+justify-content: center;
+    gap: 10px;
+    
+
+
+}
+a{
+    color: white;
+    text-decoration: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 10px;
+
+}
+#service{
+    font-size: 20px;
+    
+}
+
+#parent{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: url(image/bammi.jpg);
+    background-color: rgba(0, 0, 0, 0.99);
+    left: 0;
+    top: 0;
+
+
+
+
+}
+
+#overlay{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.1);
+
+}
+#parent2{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(216, 220, 227);
+    left: 0;
+    top: 0;
+
+}
+
+.slider{
+    width: 450px;
+    height: 650px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 10px;
+    background-size: cover;
+    background-position: center 40%;
+    animation: slideshow 25s infinite;
+    transition: background-image 1s ease-in-out;
+
+}
+
+@keyframes slideshow{
+    0%{
+        background-image: url(image/IMG_E6645.JPG);
+    }
+    20%{
+        background-image: url(image/IMG_6046\ copy.jpg);
+    }
+    40%{
+        background-image: url(image/bammi.jpg);
+    }
+    60%{
+        background-image: url(image/WFRS0089.PNG);
+    }
+    80%{
+        background-image: url(image/BLJ_8733\ copy\ 2.jpg);
+    }
+    100%{
+        background-image: url(image/IMG_E6645.JPG);
+    }
+
+}
+#heywhybam{
+    position: absolute;
+    left: 50px;
+    top: 40px;
+    color: rgb(255, 255, 255);
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.8);
+
+}
+
+#bam{
+    font-size: 70px;
+
+}
+#home{
+    position: absolute;
+    font-size: 20;
+    left: 120px;
+    
+    
+}
+
+#number{
+    position: absolute;
+    top: 82%;
+    left: 30%;
+    font-size: 18px;
+    color: white;
+
+}
+#ig{
+    position: absolute;
+    top: 82%;
+    font-size: 19px;
+    left: 30%;
+    color: white;
+    
+}
+#igp{
+    background-image: url(image/IMG_6641.JPG);
+     position: absolute;
+ height: 3%;
+    width: 2%;
+    background-color: white;
+    text-align: center;
+    top:82%;
+    box-shadow: 20px 15px 20px rgb(233, 222, 222);
+    left: 28%;
+      border-radius: 15px;
+
+
+}
+#name{
+    position: absolute;
+    width: 80%;
+    height:50%;
+    background-color: rgba(0, 0, 0, 0.8);
+    left: 10%;
+    border-radius: 12px;
+    bottom: 25%;
+    
+}
+#client{
+    position: absolute;
+    padding: 10px;
+    left: 25%;
+    width: 50%;
+    border-radius: 20px;
+    top: 15%;
+}
+#date{
+    position: absolute;
+    padding: 10px;
+    left: 25%;
+    width: 50%;
+    border-radius: 20px;
+    top: 28%;
+}
+#location{
+    position: absolute;
+    padding: 10px;
+    left: 25%;
+    width: 50%;
+    border-radius: 20px;
+    top: 40%;
+}
+#event{
+    position: absolute;
+    padding: 10px;
+    left: 25%;
+    width: 50%;
+    border-radius: 20px;
+    top: 50%;
+}
+#submit{
+    position: absolute;
+    padding: 10px;
+    left: 25%;
+    width: 50%;
+    border-radius: 20px;
+    top: 65%;
+    background-color: blue;
+    color: white;
+
+}
+#submit:hover{
+    background-color: rgb(255, 0, 0);
+    color: rgb(249, 249, 249);
+    position: absolute;
+}
+
+
+#booking{
+    position: absolute;
+    left: 27%;
+    top: 3px;
+    font-size: 22px;
+    color: rgb(0, 4, 255);
+}
+
+#hello{
+    position: absolute;
+    left: 8%;
+    top: 10%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 10px;
+}
+
+#tiktok{
+      background-image: url(image/IMG_6641.JPG);
+     position: absolute;
+ height: 2%;
+    width:2%;
+    background-color: white;
+    text-align: center;
+    top:77.4%;
+    box-shadow: 20px 15px 20px rgb(233, 222, 222);
+    left: 28%;
+      border-radius: 15px;
+}
+
+#tik{
+    position: absolute;
+    top:77%;
+    font-size: 19px;
+    left: 30%;
+    color: white;
+}
+
+#i{
+    position: absolute;
+    font-size: 44px;
+    color: rgb(47, 0, 255);
+    left: 22px;
+    top: 22%;
+}
+
+#info{
+    position: absolute;
+    left: 33px;
+    bottom: 30%;
+    
+
+}
+#down{
+    position: absolute;
+    padding: 1px;
+    background-color: rgb(185, 112, 3);
+    top: 97%;
+    width: 99.3%;
+    color: white;
+    bottom: 0;
+    
+    
+}
+#call{
+    position: absolute;
+    left: 5%;
+    font-size: 12px;
+}
+
+#price{
+    position: absolute;
+    height: 43%;
+    width: 70%;
+    left: 11%;
+    top: 8%;
+
+}
+#price2{
+    position: absolute;
+    height: 43%;
+    width: 70%;
+    left: 11%;
+    top: 53%;
+
+}
+#last{
+    position: absolute;
+right: 0;
+top: 10%;
+height: 90%;
+
+background-image: cover;
+
+}
+}
+
+@media (min-width:557px) and (max-width:728px) {
+   #link{
+    display: flex;
+    flex-direction: row;
+    padding: 15px;
+    background-color: rgb(0, 0, 0);
+justify-content: center;
+    gap: 10px;
+    
+
+
+}
+a{
+    color: white;
+    text-decoration: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 10px;
+
+}
+#service{
+    font-size: 20px;
+    
+}
+
+#parent{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-image: url(image/bammi.jpg);
+    background-color: rgba(0, 0, 0, 0.99);
+    left: 0;
+    top: 0;
+
+
+
+
+}
+
+#overlay{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.1);
+
+}
+#parent2{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(216, 220, 227);
+    left: 0;
+    top: 0;
+
+}
+
+.slider{
+    width: 450px;
+    height: 650px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 10px;
+    background-size: cover;
+    background-position: center 40%;
+    animation: slideshow 25s infinite;
+    transition: background-image 1s ease-in-out;
+
+}
+
+@keyframes slideshow{
+    0%{
+        background-image: url(image/IMG_E6645.JPG);
+    }
+    20%{
+        background-image: url(image/IMG_6046\ copy.jpg);
+    }
+    40%{
+        background-image: url(image/bammi.jpg);
+    }
+    60%{
+        background-image: url(image/WFRS0089.PNG);
+    }
+    80%{
+        background-image: url(image/BLJ_8733\ copy\ 2.jpg);
+    }
+    100%{
+        background-image: url(image/IMG_E6645.JPG);
+    }
+
+}
+#heywhybam{
+    position: absolute;
+    left: 50px;
+    top: 40px;
+    color: rgb(255, 255, 255);
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.8);
+
+}
+
+#bam{
+    font-size: 70px;
+
+}
+#home{
+    position: absolute;
+    font-size: 20;
+    left: 120px;
+    
+    
+}
+
+#number{
+    position: absolute;
+    top: 82%;
+    left: 30%;
+    font-size: 18px;
+    color: white;
+
+}
+#ig{
+    position: absolute;
+    top: 82%;
+    font-size: 19px;
+    left: 30%;
+    color: white;
+    
+}
+#igp{
+    background-image: url(image/IMG_6641.JPG);
+     position: absolute;
+ height: 3%;
+    width: 2%;
+    background-color: white;
+    text-align: center;
+    top:82%;
+    box-shadow: 20px 15px 20px rgb(233, 222, 222);
+    left: 28%;
+      border-radius: 15px;
+
+
+}
+#name{
+    position: absolute;
+    width: 80%;
+    height:50%;
+    background-color: rgba(0, 0, 0, 0.8);
+    left: 10%;
+    border-radius: 12px;
+    bottom: 25%;
+    
+}
+#client{
+    position: absolute;
+    padding: 10px;
+    left: 25%;
+    width: 50%;
+    border-radius: 20px;
+    top: 15%;
+}
+#date{
+    position: absolute;
+    padding: 10px;
+    left: 25%;
+    width: 50%;
+    border-radius: 20px;
+    top: 28%;
+}
+#location{
+    position: absolute;
+    padding: 10px;
+    left: 25%;
+    width: 50%;
+    border-radius: 20px;
+    top: 40%;
+}
+#event{
+    position: absolute;
+    padding: 10px;
+    left: 25%;
+    width: 50%;
+    border-radius: 20px;
+    top: 50%;
+}
+#submit{
+    position: absolute;
+    padding: 10px;
+    left: 25%;
+    width: 50%;
+    border-radius: 20px;
+    top: 65%;
+    background-color: blue;
+    color: white;
+
+}
+#submit:hover{
+    background-color: rgb(255, 0, 0);
+    color: rgb(249, 249, 249);
+    position: absolute;
+}
+
+
+#booking{
+    position: absolute;
+    left: 27%;
+    top: 3px;
+    font-size: 22px;
+    color: rgb(0, 4, 255);
+}
+
+#hello{
+    position: absolute;
+    left: 8%;
+    top: 10%;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 10px;
+}
+
+#tiktok{
+      background-image: url(image/IMG_6641.JPG);
+     position: absolute;
+ height: 2%;
+    width:2%;
+    background-color: white;
+    text-align: center;
+    top:77.4%;
+    box-shadow: 20px 15px 20px rgb(233, 222, 222);
+    left: 28%;
+      border-radius: 15px;
+}
+
+#tik{
+    position: absolute;
+    top:77%;
+    font-size: 19px;
+    left: 30%;
+    color: white;
+}
+
+#i{
+    position: absolute;
+    font-size: 44px;
+    color: rgb(47, 0, 255);
+    left: 22px;
+    top: 22%;
+}
+
+#info{
+    position: absolute;
+    left: 33px;
+    bottom: 30%;
+    
+
+}
+#down{
+    position: absolute;
+    padding: 1px;
+    background-color: rgb(185, 112, 3);
+    top: 97%;
+    width: 99.3%;
+    color: white;
+    bottom: 0;
+    
+    
+}
+#call{
+    position: absolute;
+    left: 5%;
+    font-size: 12px;
+}
+
+#price{
+    position: absolute;
+    height: 43%;
+    width: 60%;
+    left: 14%;
+    top: 8%;
+
+}
+#price2{
+    position: absolute;
+    height: 47%;
+    width: 60%;
+    left: 14%;
+    top: 50%;
+
+}
+#last{
+    position: absolute;
+right: 0;
+top: 10%;
+height: 98%;
+
+background-image: cover;
+
+}
+}
